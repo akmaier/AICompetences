@@ -2,8 +2,9 @@
 
 A beamer slide deck for AI literacy at Friedrich-Alexander-Universität
 Erlangen-Nürnberg (FAU). The deck is aimed at **students, employees and
-professors** alike and follows the **5 × 5 rule**: at most 5 bullets per
-slide, at most 5 words per bullet.
+professors** alike and follows a relaxed *"5 × 5+"* guideline: roughly
+5 bullets per slide, each ≤ ~8 words. The strict 5 × 5 form was loosened
+so that bullets read as short sentences rather than cryptic noun phrases.
 
 ## Purpose
 
@@ -22,28 +23,37 @@ Bring every member of FAU to a shared, baseline understanding of:
    and modern AI tooling (Python, LLM APIs, Claude Code, Codex,
    OpenCode).
 
+The deck has **two explicit course goals**:
+
+- A **course for everyone at FAU** — an open, foundational track for
+  students, employees and professors. Lectures, case studies and short
+  exercises mapped to UNESCO *Acquire / Deepen*.
+- A **Master of honors** specialisation (**30 ECTS**) — a deep track for
+  high-performing students. Four 6-ECTS module deep-dives plus a 6-ECTS
+  honors thesis with an AI focus, mapped to UNESCO *Deepen / Create*.
+
 The deck is meant to seed a campus-wide conversation, not to replace a
 full training programme. It is short enough to be delivered in a
 30–45-minute keynote or unpacked into a 90-minute workshop. The
 **modules in section 5** define the natural follow-up curriculum.
 
-## Plan / structure (33 slides)
+## Plan / structure (35 slides)
 
 | #  | Slide                                       | Role                |
 |----|---------------------------------------------|---------------------|
 | 1  | Title                                       | FAU brand title     |
-| 2  | Outline                                     | 5 outline bullets   |
+| 2  | Outline                                     | Bullet list         |
 | 3  | Section: *Why AI literacy cannot wait*      | Divider             |
 | 4  | The urgency in one picture                  | Custom plot         |
-| 5  | Three forces collide                        | 5 × 5 bullets       |
+| 5  | Three forces collide                        | Bullet list         |
 | 6  | Section: *UNESCO AI competency framework*   | Divider             |
-| 7  | Framework at a glance                       | 5 × 5 bullets       |
-| 8  | Five dimensions of AI competency            | 5 × 5 bullets       |
-| 9  | Three progression levels                    | 5 × 5 bullets       |
-| 10 | Acquire — baseline                          | 5 × 5 bullets       |
-| 11 | Deepen — integration                        | 5 × 5 bullets       |
-| 12 | Create — innovation                         | 5 × 5 bullets       |
-| 13 | Five guiding UNESCO principles              | 5 × 5 bullets       |
+| 7  | Framework at a glance                       | Bullet list         |
+| 8  | Five dimensions of AI competency            | Bullet list         |
+| 9  | Three progression levels                    | Bullet list         |
+| 10 | Acquire — baseline                          | Bullet list         |
+| 11 | Deepen — integration                        | Bullet list         |
+| 12 | Create — innovation                         | Bullet list         |
+| 13 | Five guiding UNESCO principles              | Bullet list         |
 | 14 | Section: *Five lessons from the frontier*   | Divider             |
 | 15 | Lesson 1 — Mind the divide                  | Great AI divide     |
 | 16 | Lesson 2 — Inside the engine                | Peering inside      |
@@ -51,22 +61,24 @@ full training programme. It is short enough to be delivered in a
 | 18 | Lesson 4 — Audit the citations              | Catching the liars  |
 | 19 | Lesson 5 — Protect human craft              | Don't let the robots|
 | 20 | Section: *FAU call to action*               | Divider             |
-| 21 | For students                                | 5 × 5 bullets       |
-| 22 | For employees                               | 5 × 5 bullets       |
-| 23 | For professors                              | 5 × 5 bullets       |
-| 24 | FAU guiding principles                      | 5 × 5 bullets       |
-| 25 | Next steps for FAU                          | 5 × 5 bullets       |
+| 21 | For students                                | Bullet list         |
+| 22 | For employees                               | Bullet list         |
+| 23 | For professors                              | Bullet list         |
+| 24 | FAU guiding principles                      | Bullet list         |
+| 25 | Next steps for FAU                          | Bullet list         |
 | 26 | Section: *Course outline*                   | Divider             |
-| 27 | Course at a glance                          | Module overview     |
-| 28 | **Module 1: Understanding AI**              | CS, ML, NN, LLMs    |
-| 29 | **Module 2: AI at FAU**                     | Python, APIs, tools |
-| 30 | **Module 3: Self-determined AI use**        | Autonomy, ethics    |
-| 31 | **Module 4: AI and Society**                | Society, EU AI Act  |
-| 32 | References                                  | UNESCO + 5 essays   |
-| 33 | Thank you                                   | Closing quote       |
+| 27 | **Course goals**                            | The two-track aim   |
+| 28 | **Two tracks, one curriculum**              | Open vs. honors     |
+| 29 | **Module 1: Understanding AI**              | CS, ML, NN, LLMs    |
+| 30 | **Module 2: AI at FAU**                     | Python, APIs, tools |
+| 31 | **Module 3: Self-determined AI use**        | Autonomy, ethics    |
+| 32 | **Module 4: AI and Society**                | Society, EU AI Act  |
+| 33 | **Master of honors (30 ECTS)**              | The deep track      |
+| 34 | References                                  | UNESCO + 5 essays   |
+| 35 | Thank you                                   | Closing quote       |
 
-Each content slide carries exactly **5 bullets of ≤ 5 words** (the 5 × 5
-rule). Section dividers and figure/title/reference slides are exempt.
+Each content slide carries roughly **5 bullets of ≤ 8 words**. Section
+dividers and figure/title/reference slides are exempt.
 
 ## The course modules
 
@@ -79,6 +91,25 @@ rule). Section dividers and figure/title/reference slides are exempt.
 
 The mapping is shown on each module slide via the inline source line at
 the bottom.
+
+### Master of honors specialisation (30 ECTS)
+
+The honors track is a depth path for high-performing FAU Master's
+students who want to lead AI initiatives. Indicative structure (final
+accreditation to be defined with the relevant FAU faculties):
+
+| Component                                  | ECTS | UNESCO mapping              |
+|--------------------------------------------|------|-----------------------------|
+| Module 1 deep-dive (CS, ML, NN, LLMs)       | 6    | AI foundations — *Deepen*   |
+| Module 2 deep-dive (Python, APIs, agents)   | 6    | AI foundations — *Deepen*   |
+| Module 3 deep-dive (autonomy, ethics)       | 6    | Human-centred / Ethics — *Deepen* |
+| Module 4 deep-dive (society, EU AI Act)     | 6    | Ethics of AI — *Create*     |
+| Honors thesis with AI focus                 | 6    | *Create*                    |
+| **Total**                                   | **30** | UNESCO *Acquire → Create*   |
+
+Honors students complete the four module deep-dives with hands-on
+projects, then a 6-ECTS thesis applying AI competencies to a real FAU
+problem.
 
 ## Inline source attribution
 
@@ -151,7 +182,7 @@ cd output_tex
 latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-The output is `output_tex/main.pdf` (33 slides, 16 : 9).
+The output is `output_tex/main.pdf` (35 slides, 16 : 9).
 
 To clean intermediate files:
 
@@ -168,7 +199,7 @@ latexmk -C
 ├── unesco_ai_competences.pdf          source UNESCO framework (1.1 MB)
 └── output_tex/
     ├── main.tex                       the slide deck source
-    ├── main.pdf                       compiled deck (33 slides)
+    ├── main.pdf                       compiled deck (35 slides)
     ├── bibliography.bib               (legacy, unused in this deck)
     ├── styles/                        FAU beamer theme (T. Roith, 2022)
     ├── template-art/                  FAU title images & word marks
@@ -178,15 +209,14 @@ latexmk -C
         └── urgency_plot.png           PNG version for previewing
 ```
 
-## Notes on the 5 × 5 rule
+## Notes on the bullet style
 
-The rule is a soft constraint on cognitive load, not a typographic
-straitjacket. The deck applies it strictly to every bullet-list slide
-(slides 2, 5, 7–13, 15–19, 21–25, 27–31). Slides that are *not* bullet
-lists — the title, section dividers, the urgency figure, references
-and thank-you — are exempt by design, since adding bullets to them
-would defeat their purpose.
+Each content slide aims for roughly **5 bullets of ≤ 8 words**. The
+original 5 × 5 rule (5 bullets, 5 words each) turned out to be too
+terse: bullets became cryptic noun phrases that needed the speaker to
+decode them. The relaxed *"5 × 5+"* style preserves brevity while
+letting bullets read as short, complete thoughts.
 
-Hyphenated compounds (`teacher–AI–student`, `AI-assisted`,
-`year-on-year`, `AI-off`) and short module labels (`Module 1:`,
-`Module 2:`, …) are counted as one word each.
+Slides that are *not* bullet lists — the title, section dividers, the
+urgency figure, references and thank-you — are exempt by design, since
+adding bullets to them would defeat their purpose.
