@@ -58,10 +58,10 @@ full training programme. It is short enough to be delivered in a
 | 25 | Next steps for FAU                          | 5 × 5 bullets       |
 | 26 | Section: *Course outline*                   | Divider             |
 | 27 | Course at a glance                          | Module overview     |
-| 28 | **Modul 1: Künstliche Intelligenz verstehen** | CS, ML, NN, LLMs  |
-| 29 | **Modul 2: KI im Studium und an der FAU**   | Python, APIs, tools |
-| 30 | **Modul 3: Selbstbestimmter Einsatz von KI** | Autonomy, ethics   |
-| 31 | **Modul 4: KI und Gesellschaft**            | Society, EU AI Act  |
+| 28 | **Module 1: Understanding AI**              | CS, ML, NN, LLMs    |
+| 29 | **Module 2: AI at FAU**                     | Python, APIs, tools |
+| 30 | **Module 3: Self-determined AI use**        | Autonomy, ethics    |
+| 31 | **Module 4: AI and Society**                | Society, EU AI Act  |
 | 32 | References                                  | UNESCO + 5 essays   |
 | 33 | Thank you                                   | Closing quote       |
 
@@ -70,12 +70,12 @@ rule). Section dividers and figure/title/reference slides are exempt.
 
 ## The course modules
 
-| Modul                                       | Maps to UNESCO                | Covers                                                |
-|---------------------------------------------|-------------------------------|-------------------------------------------------------|
-| 1. Künstliche Intelligenz verstehen         | AI foundations — *Acquire*    | CS basics, algorithms & data structures, ML basics, neural networks, LLMs & agents |
-| 2. KI im Studium und an der FAU             | AI foundations — *Deepen*     | Python for AI, LLM APIs & prompts, Claude Code, Codex, OpenCode, FAU policies & citation |
-| 3. Selbstbestimmter Einsatz von KI          | Human-centred mindset / Ethics — *Deepen* | UNESCO Acquire mapping, critical evaluation, AI-off practice, deskilling awareness, accountability |
-| 4. KI und Gesellschaft                      | Ethics of AI — *Create*       | AI ethics & rights, inclusion/equity/sustainability, EU AI Act, citizenship, democratic dialogue |
+| Module                            | Maps to UNESCO                | Covers                                                |
+|-----------------------------------|-------------------------------|-------------------------------------------------------|
+| 1. Understanding AI               | AI foundations — *Acquire*    | CS basics, algorithms & data structures, ML basics, neural networks, LLMs & agents |
+| 2. AI at FAU                      | AI foundations — *Deepen*     | Python for AI, LLM APIs & prompts, Claude Code, Codex, OpenCode, FAU policies & citation |
+| 3. Self-determined AI use         | Human-centred mindset / Ethics — *Deepen* | UNESCO Acquire mapping, critical evaluation, AI-off practice, deskilling awareness, accountability |
+| 4. AI and Society                 | Ethics of AI — *Create*       | AI ethics & rights, inclusion/equity/sustainability, EU AI Act, citizenship, democratic dialogue |
 
 The mapping is shown on each module slide via the inline source line at
 the bottom.
@@ -188,5 +188,5 @@ and thank-you — are exempt by design, since adding bullets to them
 would defeat their purpose.
 
 Hyphenated compounds (`teacher–AI–student`, `AI-assisted`,
-`year-on-year`, `AI-off`) and short module labels (`Modul 1:`,
-`Modul 2:`, …) are counted as one word each.
+`year-on-year`, `AI-off`) and short module labels (`Module 1:`,
+`Module 2:`, …) are counted as one word each.
