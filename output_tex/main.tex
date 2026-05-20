@@ -1,0 +1,484 @@
+% ==============================================================================
+% "AI Literacy at FAU - From UNESCO framework to FAU practice"
+% A slide deck for students, employees and professors at FAU
+% Erlangen-Nuernberg.
+%
+% Built on the FAU beamer template (Tim Roith, 2022).
+%
+% Slides follow the 5x5 rule (at most 5 bullets per slide, at most 5
+% words per bullet).
+%
+% Content sources:
+%   - UNESCO, "AI competency framework for teachers" (2024).
+%   - Andreas Maier substack: 5 essays (see References slide).
+% ==============================================================================
+\documentclass[final]{beamer}
+
+\usepackage[institute=FAU,
+            aspectratio=169,
+            fontsize=11,
+            fontbaselineskip=13,
+            scale=1.,
+            InsertTotalFoot
+           ]{styles/beamerthemefau}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usetikzlibrary{positioning,arrows.meta,shadows}
+
+\graphicspath{{figures/}}
+
+% ----------------------------------------------------------------------------------------
+% Title page metadata
+% ----------------------------------------------------------------------------------------
+\title[AI Literacy at FAU]{AI Literacy at FAU}
+\subtitle{From the UNESCO framework to FAU practice}
+\author[A.~Maier]{Andreas Maier}
+\institute[FAU]{Friedrich-Alexander-Universit\"at Erlangen-N\"urnberg}
+\date{2026}
+
+% Compact itemize spacing helper - keeps 5 bullets on one slide tidy.
+\newcommand{\bigbullets}{\setlength{\itemsep}{0.55em}\large}
+
+% Inline source citation - bottom-right, small, gray, italic.
+\newcommand{\srcline}[1]{%
+  \vfill
+  \hbox to \linewidth{\hfill{\scriptsize\itshape\color{black!55}#1}}%
+}
+
+% Short URL helpers for the substack essays.
+\newcommand{\akMaierUrl}[1]{\href{https://akmaier.substack.com/p/#1}{akmaier.substack.com/p/#1}}
+\newcommand{\unescoUrl}{\href{https://unesdoc.unesco.org/ark:/48223/pf0000391104}{unesdoc.unesco.org/ark:/48223/pf0000391104}}
+
+% ================================================
+% The main document
+% ------------------------------------------------
+\begin{document}
+
+% --------------------------------------------------------------------------
+% Slide 1 - Title
+% --------------------------------------------------------------------------
+\begin{frame}[t,titleimage]{-}
+\titlepage%
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 2 - Outline
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Outline}
+\begin{itemize}\bigbullets
+  \item Why AI literacy now
+  \item UNESCO competency framework
+  \item Five frontier lessons
+  \item FAU call to action
+  \item Course outline modules
+\end{itemize}
+\end{frame}
+
+% ==========================================================================
+% PART 1 - WHY NOW: THE URGENCY
+% ==========================================================================
+\begin{frame}[t,title]{-}
+Why AI literacy cannot wait
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 4 - The urgency plot
+% --------------------------------------------------------------------------
+\begin{frame}[t]{The urgency in one picture}
+\vspace{0.2em}
+\begin{center}
+  \includegraphics[width=.97\textwidth,height=.70\textheight,keepaspectratio]{urgency_plot.pdf}
+\end{center}
+\srcline{Sources: UNESCO 2024; Lancet citation audit, 2026; Maier, ``Catching the liars''.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 5 - Three forces collide
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Three forces collide}{Why every member of FAU is affected}
+\begin{itemize}\bigbullets
+  \item Capability scales exponentially yearly
+  \item Integrity erodes inside papers
+  \item Guidance lags behind technology
+  \item Teacher--AI--student triangle is new
+  \item Students adopt before training
+\end{itemize}
+\srcline{Source: UNESCO, \emph{AI competency framework for teachers}, 2024 -- \unescoUrl.}
+\end{frame}
+
+% ==========================================================================
+% PART 2 - UNESCO AI COMPETENCY FRAMEWORK
+% ==========================================================================
+\begin{frame}[t,title]{-}
+UNESCO AI competency framework
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 7 - Framework at a glance
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Framework at a glance}{UNESCO, 2024}
+\begin{itemize}\bigbullets
+  \item Published by UNESCO, 2024
+  \item First global teacher AI framework
+  \item Five dimensions of competency
+  \item Three progression levels each
+  \item Fifteen competency blocks total
+\end{itemize}
+\srcline{Source: UNESCO, \emph{AI competency framework for teachers}, 2024 -- \unescoUrl.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 8 - Five dimensions
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Five dimensions of AI competency}
+\begin{itemize}\bigbullets
+  \item Human-centred mindset
+  \item Ethics of AI
+  \item AI foundations and applications
+  \item AI pedagogy
+  \item AI for professional learning
+\end{itemize}
+\srcline{Source: UNESCO 2024, Chapter~3, Table~1.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 9 - Three progression levels
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Three progression levels}
+\begin{itemize}\bigbullets
+  \item Acquire: foundational AI literacy
+  \item Deepen: confident classroom integration
+  \item Create: design new practices
+  \item Levels build on each other
+  \item Personalise progression per teacher
+\end{itemize}
+\srcline{Source: UNESCO 2024, Chapter~3.3.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 10 - Acquire
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Acquire}{The baseline every educator needs}
+\begin{itemize}\bigbullets
+  \item Human agency before AI
+  \item Recognise core ethical principles
+  \item Basic AI techniques and tools
+  \item AI-assisted lesson planning
+  \item Self-assess professional learning needs
+\end{itemize}
+\srcline{Source: UNESCO 2024, Chapter~4.1, Table~2.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 11 - Deepen
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Deepen}{Confident, responsible classroom integration}
+\begin{itemize}\bigbullets
+  \item Hold AI humanly accountable
+  \item Apply safe responsible use
+  \item Operate validated AI tools
+  \item Integrate AI into pedagogy
+  \item Enrich peer-learning communities
+\end{itemize}
+\srcline{Source: UNESCO 2024, Chapter~4.2, Table~3.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 12 - Create
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Create}{Shape the future of teaching}
+\begin{itemize}\bigbullets
+  \item Champion broad social responsibility
+  \item Co-create AI ethical rules
+  \item Customise AI for inclusion
+  \item Innovate new pedagogical scenarios
+  \item Transform professional development culture
+\end{itemize}
+\srcline{Source: UNESCO 2024, Chapter~4.3, Table~4.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 13 - Key UNESCO principles
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Five guiding UNESCO principles}
+\begin{itemize}\bigbullets
+  \item Human-centred, never replaces teachers
+  \item Inclusive digital futures everywhere
+  \item Trustworthy, environmentally sustainable AI
+  \item Protect rights, redefine roles
+  \item Lifelong professional learning required
+\end{itemize}
+\srcline{Source: UNESCO 2024, Chapter~2.}
+\end{frame}
+
+% ==========================================================================
+% PART 3 - FIVE LESSONS FROM THE FRONTIER
+% ==========================================================================
+\begin{frame}[t,title]{-}
+Five lessons from the frontier
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 15 - Lesson 1: The Great AI Divide
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Lesson 1: Mind the divide}{The great AI divide}
+\begin{itemize}\bigbullets
+  \item Free chatbots mislead public perception
+  \item Frontier agents take real actions
+  \item Capability gap widens monthly
+  \item Risks concentrate at the frontier
+  \item Specialists hold the productivity edge
+\end{itemize}
+\srcline{Source: A.~Maier, ``The great AI divide'', Substack -- \akMaierUrl{the-great-ai-divide-when-free-chatbots}.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 16 - Lesson 2: Inside the engine
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Lesson 2: Inside the engine}{Peering inside Claude Code}
+\begin{itemize}\bigbullets
+  \item Core is a simple loop
+  \item 98\% of code is infrastructure
+  \item Seven safety layers protect execution
+  \item Defence in depth always wins
+  \item Reliable agents need architectural care
+\end{itemize}
+\srcline{Source: A.~Maier, ``Peering inside the engine'', Substack -- \akMaierUrl{peering-inside-the-engine-diving}.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 17 - Lesson 3: Detector arms race
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Lesson 3: Detectors are losing}{When AI writes the detectors}
+\begin{itemize}\bigbullets
+  \item Frontier models mimic human style
+  \item Closed 75\% of stylistic gap
+  \item Detector accuracy drops year-on-year
+  \item Twenty iterations fool detectors
+  \item Static defences cannot survive
+\end{itemize}
+\srcline{Source: A.~Maier, ``When the AI writes the detectors'', Substack -- \akMaierUrl{when-the-ai-writes-the-detectors}.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 18 - Lesson 4: Fabricated citations
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Lesson 4: Audit the citations}{Catching the liars}
+\begin{itemize}\bigbullets
+  \item Twelvefold increase since 2023
+  \item Lancet audit caught 4046 fakes
+  \item Plausible names, real journals
+  \item Clinical guidelines already contaminated
+  \item Verification must become routine
+\end{itemize}
+\srcline{Source: A.~Maier, ``Catching the liars'', Substack -- \akMaierUrl{catching-the-liars-a-massive-audit}.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 19 - Lesson 5: Protect the craft
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Lesson 5: Protect human craft}{Don't let robots steal it}
+\begin{itemize}\bigbullets
+  \item Deskilling: atrophy through disuse
+  \item Mis-skilling: inheriting AI biases
+  \item Never-skilling: novices skip basics
+  \item Mandate AI-off practice intervals
+  \item Design AI to amplify humans
+\end{itemize}
+\srcline{Source: A.~Maier, ``Don't let the robots steal our craft'', Substack -- \akMaierUrl{dont-let-the-robots-steal-our-craft}.}
+\end{frame}
+
+% ==========================================================================
+% PART 4 - FAU CALL TO ACTION
+% ==========================================================================
+\begin{frame}[t,title]{-}
+FAU call to action
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 21 - For students
+% --------------------------------------------------------------------------
+\begin{frame}[t]{For students}{Own your AI literacy}
+\begin{itemize}\bigbullets
+  \item Build foundational AI literacy first
+  \item Question every chatbot output
+  \item Verify all generated citations
+  \item Practice regularly without AI
+  \item Own your intellectual development
+\end{itemize}
+\srcline{Adapted from UNESCO 2024 \& Maier, ``Don't let the robots\ldots''.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 22 - For employees
+% --------------------------------------------------------------------------
+\begin{frame}[t]{For employees}{Use AI safely at work}
+\begin{itemize}\bigbullets
+  \item Audit your AI tool stack
+  \item Understand data privacy risks
+  \item Document AI-using workflows
+  \item Share lessons with colleagues
+  \item Champion human accountability always
+\end{itemize}
+\srcline{Adapted from UNESCO 2024 \& Maier, ``The great AI divide''.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 23 - For professors
+% --------------------------------------------------------------------------
+\begin{frame}[t]{For professors}{Lead the institutional response}
+\begin{itemize}\bigbullets
+  \item Redesign assessments around AI
+  \item Teach AI with subject matter
+  \item Validate tools before adopting
+  \item Reserve AI-off skill practice
+  \item Lead ethical AI discussions
+\end{itemize}
+\srcline{Adapted from UNESCO 2024, Chapter~5.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 24 - FAU guiding principles
+% --------------------------------------------------------------------------
+\begin{frame}[t]{FAU guiding principles}{Adapted from UNESCO}
+\begin{itemize}\bigbullets
+  \item Human accountability stays with us
+  \item Inclusion across all disciplines
+  \item Sustainable AI infrastructure choices
+  \item Continuous lifelong AI learning
+  \item Open dialogue on AI ethics
+\end{itemize}
+\srcline{Adapted from UNESCO 2024, Chapter~2 (key principles).}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 25 - Next steps
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Next steps for FAU}{From talk to action}
+\begin{itemize}\bigbullets
+  \item Establish AI literacy curriculum
+  \item Train trainers across faculties
+  \item Publish AI ethics handbook
+  \item Pilot performance-based assessments
+  \item Build cross-faculty learning community
+\end{itemize}
+\srcline{Inspired by UNESCO 2024, Chapter~5 (implementation strategies).}
+\end{frame}
+
+% ==========================================================================
+% PART 5 - COURSE OUTLINE
+% ==========================================================================
+\begin{frame}[t,title]{-}
+Course outline
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 27 - Course at a glance
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Course at a glance}{Four modules, one curriculum}
+\begin{itemize}\bigbullets
+  \item Modul 1: KI verstehen
+  \item Modul 2: KI an FAU
+  \item Modul 3: Selbstbestimmter Einsatz
+  \item Modul 4: KI und Gesellschaft
+  \item Aligned with UNESCO progression
+\end{itemize}
+\srcline{Module mapping: UNESCO 2024 (Acquire $\to$ Deepen $\to$ Create).}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 28 - Modul 1
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Modul 1: KI verstehen}{Künstliche Intelligenz verstehen}
+\begin{itemize}\bigbullets
+  \item Computer science fundamentals
+  \item Algorithms and data structures
+  \item Machine learning basics
+  \item Neural networks demystified
+  \item LLMs and agents explained
+\end{itemize}
+\srcline{Maps to UNESCO ``AI foundations and applications'' (Acquire).}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 29 - Modul 2
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Modul 2: KI an der FAU}{KI im Studium und an der FAU}
+\begin{itemize}\bigbullets
+  \item Python for AI tasks
+  \item LLM APIs and prompts
+  \item Claude Code, Codex, OpenCode
+  \item FAU policies and citation
+  \item Hands-on coding exercises
+\end{itemize}
+\srcline{Tools: \href{https://www.anthropic.com/claude-code}{anthropic.com/claude-code} $\cdot$ \href{https://openai.com/codex}{openai.com/codex} $\cdot$ \href{https://opencode.ai}{opencode.ai}.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 30 - Modul 3
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Modul 3: KI selbstbestimmt nutzen}{Selbstbestimmter Einsatz von KI}
+\begin{itemize}\bigbullets
+  \item Map UNESCO Acquire competencies
+  \item Critical evaluation of outputs
+  \item Practice without AI regularly
+  \item Spot deskilling and biases
+  \item Hold AI humanly accountable
+\end{itemize}
+\srcline{Sources: UNESCO 2024 (Deepen); Maier, ``Don't let the robots steal our craft''.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 31 - Modul 4
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Modul 4: KI und Gesellschaft}{From classroom to citizenship}
+\begin{itemize}\bigbullets
+  \item AI ethics and rights
+  \item Inclusion, equity, sustainability
+  \item EU AI Act overview
+  \item Citizenship in AI era
+  \item Open democratic dialogue
+\end{itemize}
+\srcline{Sources: UNESCO 2024 (Ethics of AI \& Create); EU AI Act, 2024.}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 32 - References
+% --------------------------------------------------------------------------
+\begin{frame}[t]{References}
+\small
+\begin{itemize}\itemsep=0.35em
+  \item UNESCO, \emph{AI competency framework for teachers},
+        Paris, 2024.\\ \unescoUrl
+  \item A.~Maier, \emph{Don't let the robots steal our craft}, Substack, 2025.\\
+        \akMaierUrl{dont-let-the-robots-steal-our-craft}
+  \item A.~Maier, \emph{When the AI writes the detectors}, Substack, 2025.\\
+        \akMaierUrl{when-the-ai-writes-the-detectors}
+  \item A.~Maier, \emph{The great AI divide: when free chatbots\ldots}, Substack, 2025.\\
+        \akMaierUrl{the-great-ai-divide-when-free-chatbots}
+  \item A.~Maier, \emph{Peering inside the engine: diving\ldots}, Substack, 2025.\\
+        \akMaierUrl{peering-inside-the-engine-diving}
+  \item A.~Maier, \emph{Catching the liars: a massive audit}, Substack, 2026.\\
+        \akMaierUrl{catching-the-liars-a-massive-audit}
+\end{itemize}
+\end{frame}
+
+% --------------------------------------------------------------------------
+% Slide 33 - Thank you
+% --------------------------------------------------------------------------
+\begin{frame}[t]{Thank you!}
+\begin{center}
+  \vspace{1.2em}
+  {\Large\bfseries AI literacy is a shared task.}\\[0.6em]
+  {\large For students, employees and professors.}\\[2.0em]
+  {\normalsize\itshape ``Education remains the central space for the\\
+   transformation of our shared futures.''}\\[0.4em]
+  {\footnotesize -- Stefania Giannini, UNESCO, 2024}
+\end{center}
+\end{frame}
+
+\end{document}
